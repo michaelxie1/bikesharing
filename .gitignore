@@ -1,3 +1,10 @@
+# Citi Bike trip data (download instructions in README) and notebook output - too large for git
+data/
+*.csv
+
+# macOS Finder metadata
+.DS_Store
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
