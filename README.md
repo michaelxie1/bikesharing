@@ -2,43 +2,43 @@
 
 How, when and by whom New York's Citi Bikes are used, based on all **2.34 million trips** from August 2019. The data was prepared in Python (pandas) and visualised in Tableau.
 
-### 📊 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/michael.xie/viz/CheckoutTimesforUsers_16380444871620/CitiBikeDataAnalysisChallenge)
+### 📊 [View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/michael.xie/viz/CitiBikeNYCAugust2019Analysis/CitiBikeDataAnalysisChallenge)
 
 ## Key findings
 
 - **Most rides are short.** The median trip is **11 minutes**; three quarters of trips end within 20 minutes and 90% within 30.
-- **Weekday riding follows the commute.** On weekdays, trips peak at **8 a.m. and 5–6 p.m.** At weekends the peak moves to midday and the afternoon (12–4 p.m.).
-- **Members commute; visitors explore.** Subscribers (annual members) make **81%** of trips and ride a median of **10 minutes**. Customers (single-ride and day-pass users) ride twice as long (**20 minutes**), and **46%** of their trips are at weekends, against 23% for subscribers.
-- **About two thirds of trips are by men** (65% male, 25% female, 10% unknown). The "unknown" group is mostly customers, who often don't report their gender (43% of customer trips, against 2% of subscriber trips).
-- **Usage is spread across the whole fleet.** About 14,000 bikes were used, a median of 154 trips each. The busiest bikes made over 440 trips in the month, so they're the natural first candidates for maintenance.
+- **Weekday riding follows the commute.** On weekdays, trips peak at **8 a.m. and 5–6 p.m.** At weekends the busiest period is a broad plateau from midday to 4 p.m.
+- **Members commute; non-members explore.** Annual members make **81%** of trips and ride a median of **10 minutes**. Non-members (single-ride and day-pass users) ride twice as long (**20 minutes**), and on a daily-average basis **45%** of their riding happens at weekends, against 23% for members.
+- **Trip length differs by reported gender.** Median trips are **10 minutes for men, 12 for women and 20 when gender isn't reported**. Gender was self-reported, and 85% of the "not reported" trips are by non-members, which explains their longer rides.
+- **A small part of the fleet does a lot of the work.** About 14,000 bikes were used, with a median of 154 trips each, but about **1,500 bikes (11%) made 300 or more trips**, twice the typical bike. Those are the natural first candidates for maintenance.
 
 ## Dashboard
 
-The Tableau story walks through these questions in order:
+The Tableau story walks through these questions in order. *(Images are exported from the published dashboard.)*
 
-**How long are trips?** Trip counts by length, overall and by gender. Almost all trips end within an hour, and the most common trip length is about 5 minutes.
+**Overview:** headline numbers and a heatmap of trips by day of the week and hour of the day.
 
-![Checkout times for users](https://user-images.githubusercontent.com/60826549/143786631-9640d79a-7f97-4e0f-ae38-f30f59368f12.png)
+![Overview: headline numbers and weekday-by-hour heatmap](images/overview.png)
 
-![Checkout times by gender](https://user-images.githubusercontent.com/60826549/143786635-dfc2ff9e-ee32-40f9-8a2b-04e070f4c950.png)
+**How long are trips?** The distribution of trip lengths, with the median marked.
 
-**When do people ride?** A heatmap of trips by day of the week and hour of the day. The weekday commute peaks stand out in dark orange.
+![Trip length distribution](images/trip_length.png)
 
-![Trips by weekday per hour](https://user-images.githubusercontent.com/60826549/143786638-64debda2-d0bc-46cf-a6a9-29b6a6916f85.png)
+**Does trip length differ by group?** Each line shows how one group's trips are spread across trip lengths, so groups of different sizes can be compared fairly.
 
-![Trips by gender, weekday per hour](https://user-images.githubusercontent.com/60826549/143786643-c899f2be-c88a-4d7d-9dcb-62a3676b54c4.png)
+![Trip length by reported gender](images/trip_length_by_gender.png)
 
-**Who rides?** Trips by user type and gender for each day of the week.
+**Who rides when?** Each group's share of its weekly riding by day, using daily averages because August 2019 had five Thursdays, Fridays and Saturdays but only four of the other days.
 
-![User trips by gender per weekday](https://user-images.githubusercontent.com/60826549/143786650-80dfbe5f-23c1-457d-8bd8-d2a52adcca35.png)
+![Members vs. non-members by day of the week](images/members_vs_non_members.png)
 
-**What are the peak hours?** Total trips by starting hour across the month.
+**When are the peaks?** Average trips per hour, weekdays against weekends.
 
-![August peak hours](https://user-images.githubusercontent.com/60826549/143786656-730a99ec-9d46-4f06-a11b-3d363a67dddc.png)
+![Peak hours: weekday vs. weekend](images/peak_hours.png)
 
-**Which bikes need attention?** Bikes sized and coloured by number of trips, to prioritise maintenance.
+**Which bikes need attention?** How many trips each bike made, with the heavily used bikes highlighted.
 
-![Bike repairs](https://user-images.githubusercontent.com/60826549/143786657-f0f72901-ec46-4370-83e0-5a9368590ea4.png)
+![Trips per bike, with high-use bikes highlighted](images/bike_usage.png)
 
 ## Ideas for further analysis
 
